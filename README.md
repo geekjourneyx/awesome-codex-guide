@@ -33,6 +33,7 @@
 - [CodexGuide.ai](https://codexguide.ai/) - 中文 Codex 教程站，有 App、CLI、AGENTS.md、权限、排障和案例。
 
 社区资源可以参考，但涉及登录、订阅、API key、权限和安全策略时，先看官方资料。
+- [Alook Codex Config Generator](https://alook.ai/tools/codex-config-generator) - 免费纯浏览器本地运行的 Codex `config.toml` 可视化生成与校验工具，并附带 [JSONL 会话脱敏查看器](https://alook.ai/tools/claude-code-session-viewer)（免登录、零上传）。
 
 ## 许可证
 
