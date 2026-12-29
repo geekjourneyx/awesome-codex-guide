@@ -9,6 +9,7 @@
 | Plugins | 外部系统能力 | [awesome-codex-plugins](https://github.com/hashgraph-online/awesome-codex-plugins) |
 | MCP | 工具和上下文协议 | [Codex MCP docs](https://developers.openai.com/codex/mcp) |
 | CLI tools | 终端工作流增强 | [awesome-codex-cli](https://github.com/RoggeOhta/awesome-codex-cli) |
+| 内存排查 | 查看重复的 MCP 工具及其内存占用 | [Codex Memory Guard](https://github.com/DZRWorks/codex-memory-guard) |
 | 中文指南 | 中文学习材料 | [Codex 橙皮书](https://github.com/bozhouDev/codex-orange-book), [CodexGuide](https://github.com/freestylefly/CodexGuide), [CodexGuide.ai](https://codexguide.ai/) |
 
 ## 使用顺序
@@ -24,6 +25,8 @@
 ## 先看一眼权限
 
 看到需要 token、浏览器、数据库、云账号、本地文件写入的工具，先看源码、权限范围和数据流。
+
+使用 Codex Memory Guard 时，可先在插件目录运行 `python scripts/codex_memory_guard.py audit --share` 查看本机汇总数据。Windows 自动整理会缩减空闲工具的工作集，首次复用可能变慢。注册随应用启动的任务可能需要管理员确认，手动结束进程可能中断会话。参见[权限和使用说明](https://github.com/DZRWorks/codex-memory-guard/blob/main/docs/zh-CN.md)。
 
 ## 中文资源
 

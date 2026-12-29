@@ -245,6 +245,33 @@
       }
     },
     {
+      "id": "dzrworks-codex-memory-guard",
+      "title": "Codex Memory Guard",
+      "title_en": "Codex Memory Guard",
+      "url": "https://github.com/DZRWorks/codex-memory-guard",
+      "canonical": "https://github.com/DZRWorks/codex-memory-guard",
+      "type": "repository",
+      "category": "plugins",
+      "language": "en",
+      "summary": "排查 Codex 桌面端的内存占用，定位重复的 MCP 工具。Windows 可选自动整理空闲工作集，保留工具连接。",
+      "keywords": ["Codex Memory Guard", "Codex 内存占用", "MCP", "Windows"],
+      "use_cases": ["diagnose_codex_ram", "identify_duplicate_mcp_processes", "review_working_set_changes"],
+      "difficulty": "advanced",
+      "audience": ["developer", "agent_builder"],
+      "source_type": "community",
+      "authority": "community-curated",
+      "trust_label": "Community",
+      "risk_score": 6,
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "references": ["https://github.com/DZRWorks/codex-memory-guard/blob/main/PRIVACY.md", "https://github.com/DZRWorks/codex-memory-guard/blob/main/docs/guide.md"],
+      "related": ["hashgraph-awesome-codex-plugins", "codex-mcp-docs", "local-security-guide-zh"],
+      "agent_notes": {
+        "best_for": "Read-only aggregate RAM diagnostics and opt-in working set trims on Windows with local Python 3.11+.",
+        "not_for": "Recovering chat context or deciding that an idle process can be terminated. Startup registration may require elevation. Manual process termination can disconnect a tool."
+      }
+    },
+    {
       "id": "roggeohta-awesome-codex-cli",
       "title": "RoggeOhta/awesome-codex-cli",
       "title_en": "RoggeOhta/awesome-codex-cli",
